@@ -10,7 +10,8 @@ We do pro bono work on open source projects.
 - [core-js #1590](https://github.com/zloirock/core-js/pull/1590) (26K⭐) — A library that helps modern JavaScript work the same way in different browsers.
 - [super-productivity #11858](https://github.com/super-productivity/super-productivity/pull/11858) (24K⭐) — A cross-platform to-do list and time tracker with recurring tasks, time tracking, and sync.
 - [pr-agent #5038](https://github.com/The-PR-Agent/pr-agent/pull/5038) (17K⭐) — A pull-request reviewer that comments on code changes and suggests improvements.
-- [repowise #5940](https://github.com/repowise-dev/repowise/pull/5940) (8K⭐) — A local codebase index that maps architecture, code health, and git history for coding agents and developers.
+- [repowise #5940](https://github.com/repowise-dev/repowise/pull/5940) (9K⭐) — A local codebase index that maps architecture, code health, and git history for coding agents and developers.
+- [neo #23578](https://github.com/neomjs/neo/pull/23578) (3K⭐) — A multi-threaded JavaScript application engine for desktop and mobile web apps.
 - [poco-ai/Agentero #1224](https://github.com/poco-ai/Agentero/pull/1224) (3K⭐) — A unified research workspace for humans and agents, with PDF Q&A and citations.
 - [Brighter #4763](https://github.com/BrighterCommand/Brighter/pull/4763) (2K⭐) — A .NET command processor and messaging framework for sending and handling commands, in-process or across services.
 - [crosstl #4870](https://github.com/CrossGL/crosstl/pull/4870) (3K⭐) — A translator for GPU shaders and compute kernels across GLSL, HLSL, Metal, SPIR-V, Slang, CUDA, HIP, and WGSL.
