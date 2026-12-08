@@ -11,6 +11,7 @@ We do pro bono work on open source projects.
 - [super-productivity #11858](https://github.com/super-productivity/super-productivity/pull/11858) (24K⭐) — A cross-platform to-do list and time tracker with recurring tasks, time tracking, and sync.
 - [pr-agent #5038](https://github.com/The-PR-Agent/pr-agent/pull/5038) (17K⭐) — A pull-request reviewer that comments on code changes and suggests improvements.
 - [repowise #5940](https://github.com/repowise-dev/repowise/pull/5940) (9K⭐) — A local codebase index that maps architecture, code health, and git history for coding agents and developers.
+- [opentelemetry-go #9719](https://github.com/open-telemetry/opentelemetry-go/pull/9719) (7K⭐) — A Go implementation of the OpenTelemetry API and SDK for traces, metrics, and logs.
 - [neo #23578](https://github.com/neomjs/neo/pull/23578) (3K⭐) — A multi-threaded JavaScript application engine for desktop and mobile web apps.
 - [poco-ai/Agentero #1224](https://github.com/poco-ai/Agentero/pull/1224) (3K⭐) — A unified research workspace for humans and agents, with PDF Q&A and citations.
 - [Brighter #4763](https://github.com/BrighterCommand/Brighter/pull/4763) (2K⭐) — A .NET command processor and messaging framework for sending and handling commands, in-process or across services.
