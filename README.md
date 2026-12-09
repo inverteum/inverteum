@@ -21,10 +21,10 @@ We do pro bono work on open source projects.
 - [dreamcoder #285](https://github.com/GoDiao/dreamcoder/pull/285) — A locally run, multi-provider AI coding workspace.
 - [lgpd-skills #12](https://github.com/goul4rt/lgpd-skills/pull/12) — A toolkit of agent skills for LGPD privacy auditing and engineering in software projects.
 - [gophenberg #717](https://github.com/gopherium/gophenberg/pull/717) — A plugin-first CMS with a Go backend, a React admin, and a Gutenberg editor.
+- [claude-code-blueprint #93](https://github.com/faizkhairi/claude-code-blueprint/pull/93) — A reference architecture for Claude Code with agents, hooks, skills, and rules in graduated presets from minimal to full.
 - [ctxvault #62](https://github.com/Filippo-Venturini/ctxvault/pull/62) — Local memory for AI agents, organized into vaults you compose, control, and query.
 - [dataprof #1372](https://github.com/AndreaBozzo/dataprof/pull/1372) — A data profiler for CSV, JSON, Parquet, and DataFrames, with a Rust core and a Python API.
 - [goldener #460](https://github.com/goldener-data/goldener/pull/460) — A Python library for data-centric orchestration across the AI lifecycle.
-- [claude-code-blueprint #93](https://github.com/faizkhairi/claude-code-blueprint/pull/93) — A reference architecture for Claude Code with agents, hooks, skills, and rules in graduated presets from minimal to full.
 
 ### Projects
 
